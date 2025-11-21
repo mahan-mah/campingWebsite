@@ -1,0 +1,12 @@
+@font-face {
+    font-family: "Roboto ";
+    src: url(/fonts/roboto/Roboto-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "Roboto medium ";
+    src: url(/fonts/roboto/Roboto-Medium.ttf) format("truetype");
+}
+@font-face {
+    font-family: "archivo";
+    src: url(/fonts/archivo/Archivo-Black.ttf) format("truetype");
+}
